@@ -59,7 +59,7 @@ const Header = () => {
                         width={300}
                         height={20}
                         priority
-                        alt=""
+                        alt="Logo Mariana F. Barcellos Fisioterapeuta"
                         />
                     </Link>
                 </div>

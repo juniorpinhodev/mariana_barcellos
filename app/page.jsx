@@ -81,7 +81,7 @@ const Home = () => {
                 width={650} 
                 height={600}
                 quality={100}
-                alt="Foto de Mariana F. Barcellos" 
+                alt="Mariana F. Barcellos, fisioterapeuta especializada em fisioterapia neurofuncional" 
                 />
             </motion.div>
             )}

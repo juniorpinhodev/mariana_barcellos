@@ -15,10 +15,22 @@ const ServicosClient = () => {
   ]);
 
   const images = [
-    '/assets/servico/Massoterapia.jpeg',
-    '/assets/servico/Fisioterapia_Pediatrica.jpeg',
-    '/assets/servico/Terapias_integrativas.jpeg',
-    '/assets/servico/Mariana_Pilates.png',
+    {
+      src: '/assets/servico/Massoterapia.jpeg',
+      alt: 'Massoterapia e drenagem linfática em Palhoça',
+    },
+    {
+      src: '/assets/servico/Fisioterapia_Pediatrica.jpeg',
+      alt: 'Fisioterapia pediátrica e neurofuncional domiciliar',
+    },
+    {
+      src: '/assets/servico/Terapias_integrativas.jpeg',
+      alt: 'Terapias integrativas: auriculoterapia, Barra de Access, Cone Chinês e Reiki',
+    },
+    {
+      src: '/assets/servico/Mariana_Pilates.png',
+      alt: 'Pilates solo para postura, equilíbrio e fortalecimento',
+    },
   ];
 
   const imagesMap = {
@@ -64,9 +76,9 @@ const ServicosClient = () => {
           onMouseLeave={mouseLeaveHandler}
           className="flex flex-col items-center xl:items-start xl:max-w-[650px] text-center xl:text-left w-full"
         >
-          <h2 className="h2 text-[34px] sm:text-[36px] md:text-[38px] xl:text-[40px] mb-2 xl:mb-4 max-w-[540px] xl:max-w-none px-4 xl:px-0">
+          <h1 className="h2 text-[34px] sm:text-[36px] md:text-[38px] xl:text-[40px] mb-2 xl:mb-4 max-w-[540px] xl:max-w-none px-4 xl:px-0">
             Nossos Serviços
-          </h2>
+          </h1>
           <p className="lead max-w-[600px] mb-6 xl:mb-16 px-4 xl:px-0 text-base xl:text-lg xl:text-justify">
             Oferecemos serviços especializados para cuidar da sua saúde, bem-estar físico, emocional e energético.
           </p>
@@ -194,14 +206,14 @@ const ServicosClient = () => {
           className="relative w-[240px] h-[400px] xl:w-[383px] xl:h-[650px] mb-4 xl:mb-8 flex-shrink-0 overflow-hidden rounded-[10px]"
         >
           <div className="flex h-full">
-            {images.map((src, index) => (
+            {images.map((item, index) => (
               <div className="flex-grow-0 flex-shrink-0 basis-full h-full" key={index}>
                 <Image
-                  src={src}
+                  src={item.src}
                   width={756}
                   height={1344}
                   quality={100}
-                  alt={`Serviço ${index + 1}`}
+                  alt={item.alt}
                   className="object-cover w-full h-full"
                 />
               </div>

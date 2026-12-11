@@ -32,7 +32,7 @@ const ContatoClient = () => {
             }}
             className="flex-1 flex flex-col justify-center"
           >
-            <h3 className="h3 mb-8 text-center xl:text-left">Entre em contato</h3>
+            <h1 className="h3 mb-8 text-center xl:text-left">Entre em contato</h1>
             {/* itens */}
             <div className="flex flex-col items-start gap-12">
               {/* item endereço */}

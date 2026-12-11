@@ -34,7 +34,7 @@ const SobreClient = () => {
               width={756} 
               height={1344}
               quality={100}
-              alt="Fisioterapia Pediatrica" 
+              alt="Dra. Mariana F. Barcellos, fisioterapeuta neurofuncional em Palhoça" 
               className="object-cover w-full h-full" 
             />
           </motion.div>
@@ -50,9 +50,9 @@ const SobreClient = () => {
             transition: { delay: 2.4, duration: 0.8, ease: "easeInOut" }
           }}
           className="flex flex-col items-center xl:items-start xl:max-w-[650px] text-center xl:text-left w-full">
-            <h2 className="text-[32px] leading-[34px] xl:text-[48px] xl:leading-[54px] font-primary mb-4 xl:mb-6 max-w-[540px] xl:max-w-none">
+            <h1 className="text-[32px] leading-[34px] xl:text-[48px] xl:leading-[54px] font-primary mb-4 xl:mb-6 max-w-[540px] xl:max-w-none">
              Sobre a Mariana F. Barcellos
-            </h2>
+            </h1>
             <p className="text-base mb-6 xl:mb-8 max-w-[600px] leading-relaxed xl:text-justify">
               A Mariana Fernandes Barcellos é fisioterapeuta graduada pela Faculdade Estácio de Sá e pós-graduada em Fisioterapia Neurofuncional adulto e infantil, com título reconhecido pela Associação Brasileira de Fisioterapia Neurofuncional (ABRAFIN) em parceria com o COFFITO. Sua atuação clínica é pautada em rigor técnico, atualização científica constante e abordagem centrada no paciente.
             </p>
