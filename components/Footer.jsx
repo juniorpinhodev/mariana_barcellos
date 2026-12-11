@@ -17,7 +17,7 @@ const Footer = () => {
             <p className="text-xs text-secondary/60">
               Desenvolvido por{' '}
               <Link
-                href="https://www.juniorpinhodev.com.br"
+                href="https://www.juniorpinho.dev"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-accent hover:text-accent/80 
